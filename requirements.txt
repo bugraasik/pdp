@@ -1,0 +1,17 @@
+numpy
+scipy
+numba
+jax
+cupy-cuda13x[ctk]
+matplotlib
+opencv-python
+h5py
+jupyter
+pytest
+
+# Linux / WSL2 only, for JAX on the GPU:
+#   pip install "jax[cuda13]"
+# cuPyNumeric needs its own environment (Python 3.13, Linux / WSL2):
+#   apt install libatomic1
+#   pip install "nvidia-cupynumeric==26.6.1" "nvidia-cuda-runtime>=13,<14" numba pytest
+#   export LD_LIBRARY_PATH=<env>/lib/python3.13/site-packages/nvidia/cu13/lib

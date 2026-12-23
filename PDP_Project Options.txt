@@ -1,0 +1,23 @@
+1. Gray Scott Reaction Performance Optimization on CPU and GPU
+Goal: Python implementation of Gray Scott reaction in classical way will be provided. You are supposed to implement the same using Numpy, Numba, JAX, CuPy (CUDA) and compare performance of each.
+Goal is to improve performance step by step.
+
+On CPU: Python, Numpy, Numba, JAX
+On GPU: CuPy,CuPyNumeric, JAX 
+
+2. CPU vs GPU Performance Benchmark (OpenMP vs CUDA)
+Tech: OpenMP (CPU), CUDA (GPU).
+Goal: Implement matrix multiplication or convolution using OpenMP and CUDA, then compare speed.
+
+Multiply two N×N float matrices for N = 512, 1024, 2048, 4096. Compare a naive OpenMP version, a cache-blocked OpenMP version, a naive CUDA kernel, and a shared-memory tiled CUDA kernel.
+
+Modules: (i) OpenMP version (C/C++), (ii) CUDA version, (iii) Benchmark & visualization.
+
+3. Parallel Matrix Factorization for Recommendations
+Tech: OpenMP (C/C++), MPI.
+Goal: Build a recommendation system (Netflix-style) using parallel matrix factorization (SVD).
+Modules: (i) Data preprocessing, (ii) OpenMP kernel, (iii) MPI scaling.
+
+Example scenario: Predict movie ratings on MovieLens 1M (about 1M ratings, 6K users, 4K movies). Factor the sparse rating matrix R ≈ P·Qᵀ with K = 32 latent factors, using SGD, which is the practical way to compute an SVD-style factorization on sparse data.
+
+
